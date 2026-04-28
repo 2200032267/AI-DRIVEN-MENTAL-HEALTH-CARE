@@ -1,0 +1,8 @@
+{
+  "name": "MindAI Platform",
+  "description": "An AI-Driven Behavioral Data Analytics platform for Mental Health, designed to predict user trends and provide actionable insights in a secure, privacy-first environment.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
